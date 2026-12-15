@@ -1,0 +1,44 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: 124b6693-8f91-4f25-8dcf-3e066a60d527
+  title: Home 
+  description: Jacob Miller's website.
+  # keywords: []
+  authors:
+    - id: jacob_miller
+      name: Jacob Miller
+      email: jacob-miller-2@uiowa.edu
+      affiliations:
+        - id: Mathematics PhD.c. @ University of Iowa
+        - id: Analyst @ ICTS, University of Iowa
+  github: https://github.com/andermiller
+  exclude:
+    - '_*'
+  plugins:
+    - https://github.com/choldgraf/myst-iconify/releases/latest/download/index.mjs
+
+
+site:
+  exclude_dirs: ["_site"]
+  nav:
+    - title: Writings
+      url: /writings/mean
+    # - title: Research
+    #   url: /research/research-index
+  template: book-theme
+  parts:
+    banner: _site/_banner.md
+    navbar_end: _site/_navbar_end.md
+    # footer: _site/_footer.md
+  options:
+    style: https://github.com/jupyter-book/jupyterbook.org/raw/refs/heads/main/docs/_site/footer.md
+    logo_text: Jacob Miller
+    hide_outline: false
+    hide_toc: true
+    folders: true
+    hide_search: true
+  #   favicon: favicon.ico
+    logo: ./images/AMIA_Jacob.jpg
+  #
+  #
