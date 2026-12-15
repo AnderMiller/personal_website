@@ -166,8 +166,8 @@ Piloted applications of topological data analysis on unstructured clinical data 
 
 # Certifications \& Training
 
-- [Human Research (HRE/IRB)](https://www.citiprogram.org/verify/?w3e0546c9-fa85-4250-8a9b-bbdc12f8a1f3-49423914) 
-- [Responsible Conduct of Research](https://www.citiprogram.org/verify/?we9d00557-0ccc-4a83-82d7-1492fd299375-56812506) 
+- [CITI: Human Research](https://www.citiprogram.org/verify/?w3e0546c9-fa85-4250-8a9b-bbdc12f8a1f3-49423914) 
+- [CITI: Responsible Conduct of Research](https://www.citiprogram.org/verify/?we9d00557-0ccc-4a83-82d7-1492fd299375-56812506) 
 - HIPAA 
 - FERPA 
 - IT Security Awareness 
